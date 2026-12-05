@@ -1,0 +1,11 @@
+# Foundry
+cache/
+out/
+broadcast/
+
+# Env / secrets
+.env
+*.key
+
+# Misc
+.DS_Store
